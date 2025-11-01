@@ -3,4 +3,4 @@
 > ####  0. `CARPETAS`
 > ####  - `CLASES`
 1. ##### core/
-  - [CreateElement](/md/core/CreateElement.md)
+  - [CreateElement](CreateElement.md)
