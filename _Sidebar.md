@@ -3,4 +3,4 @@
 > ####  0. `CARPETAS`  
 - `CLASES`
 1. ##### core/
-  - [CreateElement](clases/core/CreateElement)
+  - [CreateElement](SiteBlog-UI.wiki/clases/core/CreateElement.md)
