@@ -1,6 +1,6 @@
 ### Lista de clases
 
-> #### 0. `CARPETAS`
-> #### - `CLASES`
+> ####  0. `CARPETAS`
+> ####  - `CLASES`
 1. ##### core/
-  - [CreateElement](/core/createElement.md)
+  - [CreateElement](/md/core/createElement.md)
