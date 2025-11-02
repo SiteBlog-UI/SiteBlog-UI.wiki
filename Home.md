@@ -181,3 +181,13 @@ export const renderForm = document.addEventListener("DOMContentLoaded", () => {
 ```
 
 ---
+
+## [demo con el codigo del formulario](https://siteblog-ui.infinityfree.me/?i=1)
+
+---
+
+> ## Sobre el demo
+
+Es muy simple y escueto, hasta ahora me he limitado a lo mínimo en desarrollo para poder configurar y diseñar el proyecto al máximo.  
+En este demo hay un link llamado `LOGIN` funcíona y despliega una ventana modal, así mísmo generada con el software, dentro por contenído está el formularío simple de acceso. El botón submit inicía una accíon pues he definído un action simple una vez más, y abre una nueva página html.  
+Cúando híce este demo no había desarrollado listas ni su posibilidad aun.

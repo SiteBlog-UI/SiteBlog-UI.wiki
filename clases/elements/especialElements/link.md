@@ -11,7 +11,7 @@ export class Link extends CreateElement<"link"> {
     public setLink(
         rels: string,
         hrefs: string,
-        linkType: TypesLink,
+        linkType?: TypesLink,
         title?: string,
     ) {
         if (linkType) {
@@ -26,7 +26,31 @@ export class Link extends CreateElement<"link"> {
                 this.setAttributesTag("href", hrefs);
                 this.setAttributesTag("type", linkType.css);
             }
+            if (linkType.favicon) {
+                this.setAttributesTag("rel", rels);
+                this.setAttributesTag("href", hrefs);
+                this.setAttributesTag("type", linkType.favicon);
+            }
+            if (linkType.manifest) {
+                this.setAttributesTag("rel", rels);
+                this.setAttributesTag("href", hrefs);
+            }
+            if (linkType.print) {
+                this.setAttributesTag("rel", rels);
+                this.setAttributesTag("href", hrefs);
+                this.setAttributesTag("media", linkType.print);
+            }
+            if (linkType.rss) {
+                this.setAttributesTag("rel", rels);
+                this.setAttributesTag("href", hrefs);
+                this.setAttributesTag("type", linkType.rss);
+                this.setAttributesTag("title", title!);
+            }
         }
+    }
+
+    public getLink(): Node {
+        return this.getElement();
     }
 }
 ```
