@@ -3,5 +3,5 @@
 > ####  0. `CARPETAS`  
 - `CLASES`
 1. ##### core/
-  - [text](clases/core/CreateElement)
+  - [text](CreateElement)
 
