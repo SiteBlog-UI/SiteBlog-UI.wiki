@@ -56,3 +56,20 @@ export class Link extends CreateElement<"link"> {
 ```
 
 ---
+
+### Su uso
+
+```typescript
+// Por ser simples, su uso para un link css.
+
+const linkcss = new Link();
+const elHREF = new URL("public/css/index.css", import.meta.url);
+linkcss.setLink("stytlesheet", elHREF.href, { css: "text/css" });
+document.addEventListener("DOMContentLoaded", () => {
+    document.head.appendChild(linkcss.getLink());
+});
+```
+
+Esto consigue insertar el link en el head del documento y renderízar los estilos especificados  
+¿Por qué la constante `elHREF`? Está constante es para `Parcel`
+---
